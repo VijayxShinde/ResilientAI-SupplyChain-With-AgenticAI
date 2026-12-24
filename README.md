@@ -165,3 +165,7 @@ docker exec resilientai_airflow python /app/src/batch/train.py --engine spark
 ```
 
 5. Open your public dashboard at `http://<EC2_PUBLIC_IP>:8501` (or put Nginx + Let's Encrypt HTTPS in front of `127.0.0.1:8501` with WebSocket upgrade headers enabled for Streamlit).
+
+## License
+
+Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE](LICENSE) for details.
