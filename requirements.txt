@@ -1,0 +1,30 @@
+# Core & ML
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.13.0
+pyarrow>=16.0.0
+scikit-learn>=1.5.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# AWS / S3
+boto3>=1.34.0
+botocore>=1.34.0
+
+# LLM
+google-generativeai>=0.8.0
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Streaming / Kafka
+kafka-python>=2.0.2
+
+# Testing
+pytest>=8.0.0
+
+# Airflow
+apache-airflow>=2.9.0
+typing-extensions<4.13
